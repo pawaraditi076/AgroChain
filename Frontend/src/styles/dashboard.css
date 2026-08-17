@@ -1,0 +1,711 @@
+.dashboard-page {
+    min-height: calc(100vh - 70px);
+
+    padding: 45px 5%;
+
+    background: #f7f8f4;
+}
+
+
+/* HEADER */
+
+.dashboard-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 40px;
+}
+
+.dashboard-title {
+    color: #247344;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.5px;
+}
+
+.dashboard-header h1 {
+    margin: 8px 0;
+
+    color: #103d28;
+
+    font-size: 38px;
+}
+
+.subtitle {
+    color: #6b716d;
+
+    font-size: 15px;
+}
+
+
+
+.logout-btn:hover {
+    background: #f1f1f1;
+}
+
+
+/* CARDS */
+
+.dashboard-cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 22px;
+
+    margin-bottom: 45px;
+}
+
+.dashboard-card {
+    padding: 24px;
+
+    min-height: 150px;
+
+    background: white;
+
+    border: 1px solid #e1e3df;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 4px 15px
+        rgba(0, 0, 0, 0.04);
+}
+
+.card-icon {
+    width: 48px;
+
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 12px;
+
+    font-size: 22px;
+}
+
+.card-icon.green {
+    background: #e7f6eb;
+}
+
+.card-icon.yellow {
+    background: #fff3d9;
+}
+
+.card-icon.blue {
+    background: #e5f0ff;
+}
+
+.card-icon.purple {
+    background: #f0e8ff;
+}
+
+.dashboard-card h2 {
+    margin: 18px 0 5px;
+
+    font-size: 28px;
+
+    color: #111;
+}
+
+.dashboard-card p {
+    margin: 0;
+
+    color: #737873;
+
+    font-size: 14px;
+}
+
+
+/* SECTIONS */
+
+.dashboard-section {
+    margin-top: 40px;
+}
+
+.dashboard-section h2 {
+    color: #103d28;
+
+    font-size: 25px;
+
+    margin-bottom: 20px;
+}
+
+
+/* BUYER SEARCH */
+
+.buyer-search {
+    padding: 25px;
+
+    background: white;
+
+    border: 1px solid #e1e3df;
+
+    border-radius: 16px;
+}
+
+.buyer-search h2 {
+    margin-top: 0;
+
+    color: #103d28;
+}
+
+.search-box {
+    display: flex;
+
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+
+    height: 45px;
+
+    padding: 0 15px;
+
+    border: 1px solid #d6dad5;
+
+    border-radius: 8px;
+
+    outline: none;
+}
+
+.search-box button {
+    padding: 0 25px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #237442;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+
+/* EMPTY */
+
+.empty-dashboard {
+    padding: 45px;
+
+    background: white;
+
+    border: 1px solid #e1e3df;
+
+    border-radius: 16px;
+
+    text-align: center;
+
+    color: #777;
+}
+
+.empty-dashboard span {
+    font-size: 35px;
+}
+
+
+/* ADMIN ACTIONS */
+
+.admin-actions {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.admin-action-card {
+    padding: 24px;
+
+    background: white;
+
+    border: 1px solid #e1e3df;
+
+    border-radius: 15px;
+}
+
+.admin-action-card span {
+    font-size: 30px;
+}
+
+.admin-action-card h3 {
+    color: #173d29;
+
+    margin-bottom: 8px;
+}
+
+.admin-action-card p {
+    color: #707570;
+
+    font-size: 14px;
+
+    min-height: 45px;
+}
+
+.admin-action-card button {
+    padding: 10px 18px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: #237442;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .dashboard-cards,
+    .admin-actions {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .dashboard-page {
+        padding: 30px 20px;
+    }
+
+    .dashboard-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 20px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 30px;
+    }
+
+    .dashboard-cards,
+    .admin-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box button {
+        height: 42px;
+    }
+
+}
+.farmer-dashboard {
+
+    min-height: calc(100vh - 72px);
+
+    padding: 55px 6% 80px;
+
+    background: #f7faf7;
+}
+
+
+.farmer-header {
+
+    max-width: 1200px;
+
+    margin: 0 auto 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+}
+
+
+.farmer-label {
+
+    margin: 0 0 10px;
+
+    color: #277548;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.4px;
+}
+
+
+.farmer-header h1 {
+
+    margin: 0;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 42px;
+
+    color: #17351f;
+}
+
+
+.farmer-subtitle {
+
+    margin: 12px 0 0;
+
+    color: #68766d;
+
+    font-size: 16px;
+}
+
+
+.crop-listing-section {
+
+    max-width: 1200px;
+
+    margin: auto;
+}
+
+
+.listing-header {
+
+    margin-bottom: 28px;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    gap: 25px;
+}
+
+
+.listing-label {
+
+    margin: 0 0 7px;
+
+    color: #277548;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.4px;
+}
+
+
+.listing-header h2 {
+
+    margin: 0;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 34px;
+
+    color: #17351f;
+}
+
+
+.listing-header p {
+
+    margin: 8px 0 0;
+
+    color: #68766d;
+
+    font-size: 15px;
+}
+
+
+.add-crop-outline {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 11px 18px;
+
+    border: 1px solid #237542;
+
+    border-radius: 9px;
+
+    background: white;
+
+    color: #237542;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+
+.add-crop-outline:hover {
+
+    background: #edf6ef;
+}
+
+
+.crop-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 22px;
+}
+
+
+.empty-state {
+
+    padding: 70px 20px;
+
+    text-align: center;
+
+    background: white;
+
+    border: 1px dashed #cdd9cf;
+
+    border-radius: 17px;
+}
+
+
+.empty-icon {
+
+    font-size: 50px;
+
+    margin-bottom: 10px;
+}
+
+
+.empty-state h3 {
+
+    margin: 0 0 8px;
+
+    color: #17351f;
+
+    font-size: 22px;
+}
+
+
+.empty-state p {
+
+    margin: 0 auto 22px;
+
+    color: #68766d;
+
+    font-size: 14px;
+}
+
+
+@media (max-width: 1050px) {
+
+    .crop-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .farmer-dashboard {
+
+        padding: 40px 20px 60px;
+    }
+
+
+    .farmer-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    .farmer-header h1 {
+
+        font-size: 34px;
+    }
+
+
+    .add-crop-btn {
+
+        width: 100%;
+    }
+
+
+    .listing-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    .add-crop-outline {
+
+        width: 100%;
+
+        justify-content: center;
+    }
+
+
+    .crop-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+}
+/* =========================================
+   CROP CARD ACTION BUTTONS
+========================================= */
+
+.crop-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+
+/* Edit Button */
+
+.edit-crop-btn {
+    border: none;
+    background: #eaf5ec;
+    color: #246b43;
+
+    padding: 9px 18px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.edit-crop-btn:hover {
+    background: #246b43;
+    color: white;
+
+    transform: translateY(-1px);
+}
+
+
+/* Delete Button */
+
+.delete-crop-btn {
+    border: none;
+    background: #fff0f0;
+    color: #c0392b;
+
+    padding: 9px 18px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.delete-crop-btn:hover {
+    background: #c0392b;
+    color: white;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================
+   ADD CROP BUTTON
+========================================= */
+
+.add-crop-btn {
+    border: none;
+
+    background: #246b43;
+    color: white;
+
+    padding: 12px 22px;
+
+    border-radius: 9px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.add-crop-btn:hover {
+    background: #1c5736;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 6px 15px rgba(36, 107, 67, 0.20);
+}
+
+
+/* Outline Add Crop */
+
+.add-crop-outline {
+    border: 1px solid #246b43;
+
+    background: white;
+    color: #246b43;
+
+    padding: 10px 20px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.add-crop-outline:hover {
+    background: #246b43;
+    color: white;
+}

@@ -1,0 +1,76 @@
+.marketplace{
+
+    width:90%;
+    margin:auto;
+    margin-top:35px;
+
+}
+
+.dashboard-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+.dashboard-title{
+
+    color:#2d7d46;
+    font-weight:bold;
+    font-size:15px;
+    margin-bottom:10px;
+
+}
+
+.dashboard-header h1{
+
+    font-size:45px;
+    color:#17311f;
+    margin-bottom:10px;
+
+}
+
+.subtitle{
+
+    color:#6b6b6b;
+    font-size:18px;
+
+}
+
+.header-buttons{
+
+    display:flex;
+    gap:15px;
+
+}
+
+.add-btn{
+
+    background:#2d7d46;
+    color:white;
+    border:none;
+    padding:15px 28px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+
+}
+
+.logout-btn{
+
+    background:white;
+    border:1px solid #ccc;
+    padding:15px 25px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+
+}
+
+.add-btn:hover{
+
+    background:#205d34;
+
+}

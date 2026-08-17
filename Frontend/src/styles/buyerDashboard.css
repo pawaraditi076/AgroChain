@@ -1,0 +1,569 @@
+/* =========================================
+   BUYER DASHBOARD
+========================================= */
+
+.buyer-dashboard {
+    min-height: calc(100vh - 70px);
+    background: #f7f9f6;
+    padding: 55px 6%;
+}
+
+
+/* =========================================
+   WELCOME
+========================================= */
+
+.buyer-welcome {
+    max-width: 1200px;
+    margin: 0 auto 35px;
+}
+
+.buyer-label {
+    margin: 0 0 10px;
+
+    color: #246b43;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+}
+
+.buyer-welcome h1 {
+    margin: 0;
+
+    color: #17351f;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(36px, 5vw, 52px);
+}
+
+.buyer-welcome > div > p:last-child {
+    margin-top: 12px;
+
+    color: #68766d;
+
+    font-size: 17px;
+}
+
+
+/* =========================================
+   SEARCH / FILTER
+========================================= */
+
+.marketplace-tools {
+    max-width: 1200px;
+    margin: 0 auto 50px;
+
+    display: flex;
+
+    gap: 15px;
+
+    align-items: center;
+}
+
+
+.search-box {
+    flex: 1;
+
+    min-height: 52px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 0 17px;
+
+    background: white;
+
+    border: 1px solid #dce4de;
+
+    border-radius: 11px;
+
+    transition: 0.2s;
+}
+
+.search-box:focus-within {
+    border-color: #246b43;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(36, 107, 67, 0.08);
+}
+
+.search-box span {
+    font-size: 18px;
+}
+
+.search-box input {
+    width: 100%;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: #17351f;
+
+    font-size: 15px;
+}
+
+
+.filter-box {
+    display: flex;
+
+    gap: 10px;
+}
+
+.filter-box select {
+    min-height: 52px;
+
+    padding: 0 15px;
+
+    border: 1px solid #dce4de;
+
+    border-radius: 11px;
+
+    background: white;
+
+    color: #304638;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    outline: none;
+}
+
+
+/* =========================================
+   SECTION HEADER
+========================================= */
+
+.available-section,
+.order-history {
+    max-width: 1200px;
+
+    margin: 0 auto 75px;
+}
+
+
+.section-title-row {
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+}
+
+
+.section-label {
+    margin: 0 0 6px;
+
+    color: #246b43;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+}
+
+
+.section-title-row h2 {
+    margin: 0;
+
+    color: #17351f;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 32px;
+}
+
+
+.crop-count {
+    color: #68766d;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   CROP GRID
+========================================= */
+
+.buyer-crop-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 22px;
+}
+
+
+/* =========================================
+   CROP CARD
+========================================= */
+
+.buyer-crop-card {
+    overflow: hidden;
+
+    background: white;
+
+    border: 1px solid #e0e7e1;
+
+    border-radius: 17px;
+
+    transition: 0.25s;
+}
+
+.buyer-crop-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 15px 35px
+        rgba(24, 65, 37, 0.10);
+}
+
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.buyer-crop-image {
+    height: 190px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #eaf5ec;
+
+    overflow: hidden;
+}
+
+.buyer-crop-image img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.buyer-crop-image span {
+    font-size: 65px;
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.buyer-crop-content {
+    padding: 22px;
+}
+
+
+.crop-name-row {
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    gap: 10px;
+}
+
+.crop-name-row h3 {
+    margin: 0;
+
+    color: #17351f;
+
+    font-size: 21px;
+}
+
+.crop-name-row span {
+    padding: 5px 9px;
+
+    border-radius: 6px;
+
+    background: #eaf5ec;
+
+    color: #246b43;
+
+    font-size: 11px;
+
+    font-weight: 700;
+}
+
+
+.farmer-name {
+    margin: 12px 0 7px;
+
+    color: #68766d;
+
+    font-size: 14px;
+}
+
+
+.farmer-rating {
+    color: #a06b00;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================
+   DETAILS
+========================================= */
+
+.buyer-crop-details {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 12px;
+
+    margin-top: 20px;
+
+    padding-top: 17px;
+
+    border-top: 1px solid #e7ece8;
+}
+
+.buyer-crop-details small {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #7b877f;
+
+    font-size: 12px;
+}
+
+.buyer-crop-details strong {
+    color: #17351f;
+
+    font-size: 15px;
+}
+
+.crop-price {
+    color: #246b43 !important;
+
+    font-size: 18px !important;
+}
+
+.crop-price span {
+    color: #68766d;
+
+    font-size: 12px;
+
+    font-weight: 500;
+}
+
+
+/* =========================================
+   BUY BUTTON
+========================================= */
+
+.buy-now-btn {
+    width: 100%;
+
+    margin-top: 20px;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: #246b43;
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.buy-now-btn:hover {
+    background: #1c5736;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 6px 15px
+        rgba(36, 107, 67, 0.18);
+}
+
+
+/* =========================================
+   EMPTY / LOADING
+========================================= */
+
+.buyer-message {
+    min-height: 250px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: white;
+
+    border: 1px solid #e0e7e1;
+
+    border-radius: 17px;
+
+    text-align: center;
+
+    color: #68766d;
+}
+
+.buyer-message > div {
+    font-size: 42px;
+}
+
+.buyer-message h3 {
+    margin: 12px 0 5px;
+
+    color: #17351f;
+}
+
+
+/* =========================================
+   ORDER HISTORY
+========================================= */
+
+.empty-orders {
+    min-height: 230px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: white;
+
+    border: 1px solid #e0e7e1;
+
+    border-radius: 17px;
+
+    text-align: center;
+}
+
+.order-icon {
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #eaf5ec;
+
+    font-size: 27px;
+}
+
+.empty-orders h3 {
+    margin: 15px 0 5px;
+
+    color: #17351f;
+}
+
+.empty-orders p {
+    margin: 0;
+
+    color: #68766d;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .buyer-crop-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .buyer-dashboard {
+        padding: 40px 18px;
+    }
+
+
+    .marketplace-tools {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+
+    .filter-box {
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    .filter-box select {
+        width: 100%;
+    }
+
+
+    .buyer-crop-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .section-title-row {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .section-title-row h2 {
+        font-size: 28px;
+    }
+
+}

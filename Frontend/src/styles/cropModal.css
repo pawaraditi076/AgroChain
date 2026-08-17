@@ -1,0 +1,396 @@
+/* =========================================
+   MODAL OVERLAY
+========================================= */
+
+.modal-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 5000;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 20px;
+
+    background:
+        rgba(10, 25, 15, 0.55);
+
+    backdrop-filter:
+        blur(4px);
+}
+
+
+/* =========================================
+   MODAL
+========================================= */
+
+.crop-modal {
+
+    width: 100%;
+
+    max-width: 560px;
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    background: white;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 25px 70px
+        rgba(0, 0, 0, 0.22);
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.modal-header {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    padding: 25px 28px 20px;
+
+    border-bottom:
+        1px solid
+        #edf0ed;
+}
+
+
+.modal-header p {
+
+    margin: 0 0 5px;
+
+    color: #277548;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.3px;
+}
+
+
+.modal-header h2 {
+
+    margin: 0;
+
+    color: #17351f;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 28px;
+}
+
+
+.modal-close {
+
+    width: 36px;
+
+    height: 36px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #f2f5f2;
+
+    color: #526058;
+
+    cursor: pointer;
+}
+
+
+.modal-close:hover {
+
+    background: #e8ece8;
+
+    color: #17351f;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+.crop-form {
+
+    padding: 25px 28px 28px;
+}
+
+
+.form-group {
+
+    margin-bottom: 18px;
+}
+
+
+.form-group label {
+
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #334039;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+
+    width: 100%;
+
+    padding: 12px 13px;
+
+    border:
+        1px solid
+        #d7dfd9;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    background: white;
+
+    color: #23332a;
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    font-size: 14px;
+
+    transition: 0.2s;
+}
+
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+
+    border-color: #237542;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(35, 117, 66, 0.08);
+}
+
+
+.form-group textarea {
+
+    resize: vertical;
+}
+
+
+/* =========================================
+   TWO COLUMN ROW
+========================================= */
+
+.form-row {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 15px;
+}
+
+
+/* =========================================
+   PRICE
+========================================= */
+
+.price-input {
+
+    display: flex;
+
+    align-items: center;
+
+    border:
+        1px solid
+        #d7dfd9;
+
+    border-radius: 8px;
+
+    overflow: hidden;
+}
+
+
+.price-input span {
+
+    padding: 0 13px;
+
+    color: #237542;
+
+    font-weight: 700;
+}
+
+
+.price-input input {
+
+    border: none !important;
+
+    border-radius: 0 !important;
+
+    box-shadow: none !important;
+}
+
+
+/* =========================================
+   ACTIONS
+========================================= */
+
+.modal-actions {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    margin-top: 25px;
+}
+
+
+.cancel-btn,
+.save-crop-btn {
+
+    padding: 11px 18px;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+
+.cancel-btn {
+
+    border:
+        1px solid
+        #d3dad4;
+
+    background: white;
+
+    color: #526058;
+}
+
+
+.cancel-btn:hover {
+
+    background: #f5f7f5;
+}
+
+
+.save-crop-btn {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    border: none;
+
+    background: #237542;
+
+    color: white;
+}
+
+
+.save-crop-btn:hover {
+
+    background: #1b6035;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .modal-overlay {
+
+        padding: 10px;
+    }
+
+
+    .crop-modal {
+
+        max-height: 94vh;
+
+        border-radius: 14px;
+    }
+
+
+    .modal-header {
+
+        padding:
+            20px;
+    }
+
+
+    .crop-form {
+
+        padding:
+            20px;
+    }
+
+
+    .form-row {
+
+        grid-template-columns: 1fr;
+
+        gap: 0;
+    }
+
+
+    .modal-actions {
+
+        flex-direction: column-reverse;
+    }
+
+
+    .cancel-btn,
+    .save-crop-btn {
+
+        width: 100%;
+
+        justify-content: center;
+
+    }
+
+}
