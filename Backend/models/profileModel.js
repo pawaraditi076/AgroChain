@@ -13,6 +13,7 @@ exports.getProfile = (userId, callback) => {
             full_name,
             email,
             phone,
+            upi_id,
             address,
             village,
             role,
@@ -39,30 +40,45 @@ exports.updateProfile = (
     data,
     callback
 ) => {
+    const hasUpiField = Object.prototype.hasOwnProperty.call(data, "upi_id");
 
-    const sql = `
-        UPDATE users
-        SET
-            full_name = ?,
-            phone = ?,
-            address = ?,
-            village = ?
-        WHERE user_id = ?
-    `;
+    const sql = hasUpiField
+        ? `
+            UPDATE users
+            SET
+                full_name = ?,
+                phone = ?,
+                upi_id = ?,
+                address = ?,
+                village = ?
+            WHERE user_id = ?
+        `
+        : `
+            UPDATE users
+            SET
+                full_name = ?,
+                phone = ?,
+                address = ?,
+                village = ?
+            WHERE user_id = ?
+        `;
 
-    const values = [
-
-        data.full_name,
-
-        data.phone || null,
-
-        data.address || null,
-
-        data.village || null,
-
-        userId
-
-    ];
+    const values = hasUpiField
+        ? [
+            data.full_name,
+            data.phone || null,
+            data.upi_id || null,
+            data.address || null,
+            data.village || null,
+            userId
+        ]
+        : [
+            data.full_name,
+            data.phone || null,
+            data.address || null,
+            data.village || null,
+            userId
+        ];
 
     db.query(
         sql,

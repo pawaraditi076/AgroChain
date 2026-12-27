@@ -1,5 +1,6 @@
 const profileModel =
     require("../models/profileModel");
+const { isValidUpiId, normalizeUpiId } = require("../utils/upiHelper");
 
 
 // ==========================================
@@ -83,6 +84,20 @@ exports.updateProfile = (req, res) => {
             req.body.village
 
     };
+
+    if (Object.prototype.hasOwnProperty.call(req.body || {}, "upi_id")) {
+        const rawUpi = req.body.upi_id;
+        const cleanUpi = rawUpi ? normalizeUpiId(String(rawUpi)) : "";
+
+        if (cleanUpi && !isValidUpiId(cleanUpi)) {
+            return res.status(400).json({
+                success: false,
+                message: "Enter a valid UPI ID (e.g. name@okaxis or mobile@ybl). A mobile number alone is not a valid UPI ID."
+            });
+        }
+
+        data.upi_id = cleanUpi || null;
+    }
 
 
     if (!data.full_name) {

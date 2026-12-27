@@ -1,18 +1,23 @@
 const express = require("express");
 
-const router = express.Router();
+const router =
+    express.Router();
 
 const dashboardController =
     require("../controllers/dashboardController");
 
-const verifyToken =
+const authMiddleware =
     require("../middleware/authMiddleware");
 
 
 router.get(
-    "/",
-    verifyToken,
-    dashboardController.getDashboard
+
+    "/farmer",
+
+    authMiddleware,
+
+    dashboardController.getFarmerDashboard
+
 );
 
 

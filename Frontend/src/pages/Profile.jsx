@@ -3,6 +3,7 @@ import { useNavigate } from "react-router-dom";
 
 import Navbar from "../components/Navbar";
 import API from "../services/api";
+import { useToast } from "../components/ToastProvider";
 
 import "../styles/profile.css";
 
@@ -10,6 +11,8 @@ import "../styles/profile.css";
 function Profile() {
 
     const navigate = useNavigate();
+
+    const { success, error: errorToast } = useToast();
 
     const [user, setUser] = useState(null);
 
@@ -21,6 +24,7 @@ function Profile() {
         full_name: "",
         email: "",
         phone: "",
+        upi_id: "",
         address: "",
         village: "",
         role: ""
@@ -77,6 +81,9 @@ function Profile() {
                 phone:
                     profile.phone || "",
 
+                upi_id:
+                    profile.upi_id || "",
+
                 address:
                     profile.address || "",
 
@@ -108,7 +115,20 @@ function Profile() {
 
                 localStorage.removeItem("user");
 
+                errorToast(
+                    "Your session has expired. Please login again."
+                );
+
                 navigate("/login");
+
+            }
+
+            else {
+
+                errorToast(
+                    error.response?.data?.message ||
+                    "Failed to load profile"
+                );
 
             }
 
@@ -172,6 +192,10 @@ function Profile() {
                         phone:
                             formData.phone,
 
+                        ...(user?.role === "farmer"
+                            ? { upi_id: formData.upi_id }
+                            : {}),
+
                         address:
                             formData.address,
 
@@ -187,9 +211,10 @@ function Profile() {
                 );
 
 
-            alert(
+            // Success toast
+            success(
                 response.data.message ||
-                "Profile updated successfully"
+                "Profile updated successfully!"
             );
 
 
@@ -215,6 +240,9 @@ function Profile() {
                         formData.full_name,
                     phone:
                         formData.phone,
+                    ...(oldUser?.role === "farmer"
+                        ? { upi_id: formData.upi_id || null }
+                        : {}),
                     address:
                         formData.address,
                     village:
@@ -234,7 +262,7 @@ function Profile() {
             );
 
 
-            alert(
+            errorToast(
                 error.response?.data?.message ||
                 "Failed to update profile"
             );
@@ -417,6 +445,22 @@ function Profile() {
                                     </div>
 
 
+                                    {user.role === "farmer" && (
+                                        <div className="profile-field">
+
+                                            <span>
+                                                UPI ID (Payments)
+                                            </span>
+
+                                            <strong>
+                                                {user.upi_id ||
+                                                    "Not provided"}
+                                            </strong>
+
+                                        </div>
+                                    )}
+
+
                                     <div className="profile-field">
 
                                         <span>
@@ -545,6 +589,33 @@ function Profile() {
                                     />
 
                                 </div>
+
+
+                                {user.role === "farmer" && (
+                                    <div className="form-group">
+
+                                        <label>
+                                            UPI ID (Virtual Payment Address)
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            name="upi_id"
+                                            value={
+                                                formData.upi_id
+                                            }
+                                            onChange={
+                                                handleChange
+                                            }
+                                            placeholder="e.g. yourname@okaxis or 9876543210@ybl"
+                                        />
+
+                                        <small>
+                                            Used to generate dynamic UPI QR codes when you accept UPI orders. A phone number alone is not a UPI ID.
+                                        </small>
+
+                                    </div>
+                                )}
 
 
                                 <div className="form-group">

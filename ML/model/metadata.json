@@ -1,0 +1,107 @@
+{
+  "version": "SF24-CalRF-v3",
+  "dataset": "Crop_recommendationV2.csv",
+  "dataset_rows": 2200,
+  "target": "label",
+  "features": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "all_input_features": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall",
+    "soil_moisture",
+    "soil_type",
+    "sunlight_exposure",
+    "wind_speed",
+    "organic_matter",
+    "irrigation_frequency"
+  ],
+  "classes": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "selected_model": "RF_7_Tuned",
+  "calibration": "none",
+  "cv_metrics": {
+    "RF_13_Baseline": {
+      "accuracy": 0.994091,
+      "macro_f1": 0.994087,
+      "log_loss": 0.104712,
+      "brier_score": 0.027107,
+      "ece": 0.085568
+    },
+    "RF_7_Tuned": {
+      "accuracy": 0.995455,
+      "macro_f1": 0.995451,
+      "log_loss": 0.035752,
+      "brier_score": 0.011948,
+      "ece": 0.024625
+    },
+    "ExtraTrees_7": {
+      "accuracy": 0.994091,
+      "macro_f1": 0.994082,
+      "log_loss": 0.066544,
+      "brier_score": 0.018822,
+      "ece": 0.051542
+    },
+    "HistGB_7": {
+      "accuracy": 0.990455,
+      "macro_f1": 0.990467,
+      "log_loss": 0.03646,
+      "brier_score": 0.01319,
+      "ece": 0.005054
+    },
+    "RF_7_Calibrated_Sigmoid": {
+      "accuracy": 0.995,
+      "macro_f1": 0.994997,
+      "log_loss": 0.082071,
+      "brier_score": 0.012393,
+      "ece": 0.06631
+    },
+    "RF_7_Calibrated_Isotonic": {
+      "accuracy": 0.994545,
+      "macro_f1": 0.99454,
+      "log_loss": 0.014434,
+      "brier_score": 0.007862,
+      "ece": 0.00314
+    }
+  },
+  "training_accuracy": 1.0,
+  "testing_accuracy": 0.993182,
+  "test_log_loss": 0.039058,
+  "test_brier_score": 0.013533,
+  "test_size": 0.2,
+  "random_state": 42,
+  "note": "Model confidence is calibrated across 22 mutually exclusive crop classes (summing to 100%). Agronomic suitability (0-100%) is computed independently per crop from validated dataset requirements and all 13 soil, weather, and management parameters."
+}

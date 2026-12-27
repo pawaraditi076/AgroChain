@@ -23,8 +23,15 @@ function CropCard({
                 {crop.image ? (
 
                     <img
-                        src={crop.image}
+                        src={
+                            crop.image
+                                ? `http://localhost:5000${crop.image}`
+                                : "/default-crop.png"
+                        }
                         alt={crop.crop_name}
+                        onError={(e) => {
+                        e.target.src = "/default-crop.png";
+                    }}
                     />
 
                 ) : (
@@ -42,6 +49,7 @@ function CropCard({
 
             <div className="crop-content">
 
+                {/* Title */}
 
                 <div className="crop-title-row">
 
@@ -58,8 +66,25 @@ function CropCard({
                     </div>
 
 
-                    <span className="crop-status">
-                        Active
+                    {/* DATABASE STATUS */}
+
+                    <span
+                        className={
+                            `crop-status ${
+                                crop.status || "active"
+                            }`
+                        }
+                    >
+
+                        {
+                            crop.status
+                                ? crop.status
+                                    .charAt(0)
+                                    .toUpperCase() +
+                                  crop.status.slice(1)
+                                : "Active"
+                        }
+
                     </span>
 
                 </div>
@@ -70,15 +95,10 @@ function CropCard({
                 <div className="crop-details">
 
                     <div>
-
-                        <span>
-                            Quantity
-                        </span>
-
+                        <span>Available</span>
                         <strong>
                             {crop.quantity} {crop.unit}
                         </strong>
-
                     </div>
 
 
@@ -113,7 +133,9 @@ function CropCard({
 
                     <button
                         className="edit-crop-btn"
-                        onClick={() => onEdit(crop)}
+                        onClick={() =>
+                            onEdit(crop)
+                        }
                     >
 
                         <FaEdit />
@@ -126,7 +148,9 @@ function CropCard({
                     <button
                         className="delete-crop-btn"
                         onClick={() =>
-                            onDelete(crop.crop_id)
+                            onDelete(
+                                crop.crop_id
+                            )
                         }
                     >
 
@@ -143,6 +167,8 @@ function CropCard({
         </div>
 
     );
+
 }
+
 
 export default CropCard;

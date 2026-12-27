@@ -44,8 +44,7 @@ a {
 
     overflow: hidden;
 
-    background-image:
-        url("/images/hero-farm.jpg");
+    background-image: url("/images/hero-farm.jpg");
 
     background-size: cover;
 

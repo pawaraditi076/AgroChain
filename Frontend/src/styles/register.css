@@ -330,3 +330,15 @@
     opacity: 0.7;
     cursor: not-allowed;
 }
+
+.register-hint {
+    font-size: 12px;
+    color: #666;
+    margin: 4px 0 12px;
+    line-height: 1.5;
+}
+.role-selection {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}

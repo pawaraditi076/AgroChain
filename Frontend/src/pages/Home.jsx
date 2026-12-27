@@ -1,8 +1,9 @@
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import "../styles/home.css";
 
 function Home() {
+    const navigate = useNavigate();
 
     return (
         <>
@@ -183,101 +184,93 @@ function Home() {
 
                 <div className="service-grid">
 
-
                     {/* MARKETPLACE */}
-
-                    <div className="service-card">
-
+                    <div
+                        className="service-card"
+                        onClick={() => navigate("/login")}
+                        style={{ cursor: "pointer" }}
+                        title="Click to go to Login"
+                    >
                         <div className="service-icon">
                             🛒
                         </div>
-
                         <h3>
                             Marketplace
                         </h3>
-
                         <p>
                             List crops, discover products,
                             and connect farmers directly with
                             buyers.
                         </p>
-
-                        <Link to="/marketplace">
+                        <Link to="/login" onClick={(e) => { e.stopPropagation(); }}>
                             Explore Marketplace →
                         </Link>
-
                     </div>
 
-
-                    {/* AI ADVISOR */}
-
-                    <div className="service-card">
-
+                    {/* Crop Recommendation */}
+                    <div
+                        className="service-card"
+                        onClick={() => navigate("/login")}
+                        style={{ cursor: "pointer" }}
+                        title="Click to go to Login"
+                    >
                         <div className="service-icon">
                             🤖
                         </div>
-
                         <h3>
-                            AI Crop Advisor
+                            Crop Recommendation
                         </h3>
-
                         <p>
                             Get personalized crop recommendations
                             and farming guidance using AI.
                         </p>
-
-                        <Link to="/advisor">
-                            Get AI Advice →
+                        <Link to="/login" onClick={(e) => { e.stopPropagation(); }}>
+                            Get Crop Recommendation →
                         </Link>
-
                     </div>
 
-
                     {/* DISEASE DETECTION */}
-
-                    <div className="service-card">
-
+                    <div
+                        className="service-card"
+                        onClick={() => navigate("/login")}
+                        style={{ cursor: "pointer" }}
+                        title="Click to go to Login"
+                    >
                         <div className="service-icon">
                             🌿
                         </div>
-
                         <h3>
                             Disease Detection
                         </h3>
-
                         <p>
                             Upload a crop image and get information
                             about possible crop diseases.
                         </p>
-
-                        <Link to="/disease">
+                        <Link to="/login" onClick={(e) => { e.stopPropagation(); }}>
                             Detect Disease →
                         </Link>
-
                     </div>
 
-
                     {/* GOVERNMENT SERVICES */}
-
-                    <div className="service-card">
-
+                    <div
+                        className="service-card"
+                        onClick={() => navigate("/login")}
+                        style={{ cursor: "pointer" }}
+                        title="Click to go to Login"
+                    >
                         <div className="service-icon">
                             🏛️
                         </div>
-
                         <h3>
                             Government Services
                         </h3>
-
                         <p>
                             Find agricultural schemes, subsidies,
                             and useful government information.
                         </p>
-
-                        <Link to="/government">
+                        <Link to="/login" onClick={(e) => { e.stopPropagation(); }}>
                             View Schemes →
                         </Link>
-
                     </div>
 
                 </div>

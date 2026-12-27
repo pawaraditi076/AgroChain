@@ -1,20 +1,34 @@
+
 const mysql = require("mysql2");
 require("dotenv").config();
 
-const connection = mysql.createConnection({
-    host: process.env.DB_HOST,
+const pool = mysql.createPool({
+    host: process.env.DB_HOST || "localhost",
     user: process.env.DB_USER,
     password: process.env.DB_PASSWORD,
-    database: process.env.DB_NAME
+    database: process.env.DB_NAME,
+
+    waitForConnections: true,
+    connectionLimit: 10,
+    queueLimit: 0,
+    enableKeepAlive: true,
+    keepAliveInitialDelay: 0
 });
 
-connection.connect((err) => {
+// Verify that MySQL is reachable when the server starts.
+pool.getConnection((err, connection) => {
     if (err) {
-        console.log("❌ Database Connection Failed");
-        console.log(err);
-    } else {
-        console.log("✅ MySQL Database Connected Successfully");
+        console.error("❌ MySQL connection failed:", err.message);
+        return;
     }
+
+    console.log("✅ MySQL database connected successfully.");
+    connection.release();
 });
 
-module.exports = connection;
+// Log pool-level errors without terminating the application.
+pool.on("error", (err) => {
+    console.error("MySQL pool error:", err.message);
+});
+
+module.exports = pool;

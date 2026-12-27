@@ -1,10 +1,17 @@
 const db = require("../config/db");
 
-exports.getDashboard = (farmerId, callback) => {
+
+// ==========================================
+// FARMER DASHBOARD
+// ==========================================
+
+exports.getFarmerDashboard = (farmerId, callback) => {
 
     const sql = `
+
         SELECT
 
+            /* ACTIVE LISTINGS */
             (
                 SELECT COUNT(*)
                 FROM crops
@@ -12,28 +19,73 @@ exports.getDashboard = (farmerId, callback) => {
                 AND status = 'active'
             ) AS activeListings,
 
+
+            /* TOTAL SALES */
             (
-                SELECT COALESCE(SUM(price * quantity), 0)
-                FROM crops
+                SELECT COALESCE(
+                    SUM(total_amount),
+                    0
+                )
+                FROM orders
                 WHERE farmer_id = ?
-                AND status = 'sold'
+                AND status = 'completed'
             ) AS totalSales,
 
-            0 AS buyerInquiries,
 
-            0 AS rating
+            /* UNIQUE BUYERS */
+            (
+                SELECT COUNT(
+                    DISTINCT buyer_id
+                )
+                FROM orders
+                WHERE farmer_id = ?
+            ) AS buyerInquiries,
+
+
+            /* AVERAGE RATING */
+            (
+                SELECT COALESCE(
+                    AVG(rating),
+                    0
+                )
+                FROM ratings
+                WHERE farmer_id = ?
+            ) AS rating
+
     `;
+
 
     db.query(
         sql,
-        [farmerId, farmerId],
+        [
+            farmerId,
+            farmerId,
+            farmerId,
+            farmerId
+        ],
         (err, result) => {
 
             if (err) {
-                return callback(err, null);
+
+                console.error(
+                    "Farmer Dashboard Model Error:",
+                    err
+                );
+
+                return callback(
+                    err,
+                    null
+                );
+
             }
 
-            callback(null, result[0]);
+
+            callback(
+                null,
+                result[0]
+            );
+
         }
     );
+
 };

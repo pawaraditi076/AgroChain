@@ -1,4 +1,5 @@
 const farmerModel = require("../models/farmerModel");
+const { isValidUpiId, normalizeUpiId } = require("../utils/upiHelper");
 
 
 // ==========================================
@@ -85,6 +86,17 @@ exports.updateFarmerProfile = (req, res) => {
         village: req.body.village
 
     };
+
+    if (Object.prototype.hasOwnProperty.call(req.body || {}, "upi_id")) {
+        const cleanUpi = req.body.upi_id ? normalizeUpiId(String(req.body.upi_id)) : "";
+        if (cleanUpi && !isValidUpiId(cleanUpi)) {
+            return res.status(400).json({
+                success: false,
+                message: "Enter a valid UPI ID (e.g. name@okaxis or mobile@ybl). A mobile number alone is not a valid UPI ID."
+            });
+        }
+        farmerData.upi_id = cleanUpi || null;
+    }
 
 
     // Validation

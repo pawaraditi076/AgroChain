@@ -1,0 +1,463 @@
+/* =========================================
+   RATING MODAL OVERLAY
+========================================= */
+
+.rating-modal-overlay {
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(9, 35, 22, 0.55);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    z-index: 9999;
+
+    backdrop-filter: blur(3px);
+}
+
+
+/* =========================================
+   MODAL
+========================================= */
+
+.rating-modal {
+    width: 100%;
+
+    max-width: 520px;
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    background: white;
+
+    border-radius: 18px;
+
+    padding: 30px;
+
+    box-sizing: border-box;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.rating-modal-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    border-bottom: 1px solid #e5ebe6;
+
+    padding-bottom: 20px;
+
+    margin-bottom: 20px;
+}
+
+.rating-label {
+    color: #23834a;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.4px;
+}
+
+.rating-modal-header h2 {
+    margin: 7px 0 0;
+
+    color: #073b28;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 27px;
+}
+
+.rating-close {
+    border: none;
+
+    background: #f1f5f2;
+
+    color: #496055;
+
+    width: 34px;
+    height: 34px;
+
+    border-radius: 50%;
+
+    font-size: 23px;
+
+    cursor: pointer;
+
+    line-height: 1;
+}
+
+.rating-close:hover {
+    background: #e4ece6;
+}
+
+
+/* =========================================
+   FARMER
+========================================= */
+
+.rating-farmer {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    background: #f4f9f5;
+
+    border-radius: 11px;
+
+    padding: 14px 16px;
+
+    margin-bottom: 15px;
+}
+
+.rating-farmer-icon {
+    width: 43px;
+    height: 43px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #e1f2e5;
+
+    border-radius: 50%;
+
+    font-size: 21px;
+}
+
+.rating-farmer span {
+    display: block;
+
+    color: #718078;
+
+    font-size: 12px;
+
+    margin-bottom: 3px;
+}
+
+.rating-farmer strong {
+    display: block;
+
+    color: #19382a;
+
+    font-size: 15px;
+}
+
+
+/* =========================================
+   ORDER INFO
+========================================= */
+
+.rating-order-info {
+    display: grid;
+
+    grid-template-columns:
+        auto 1fr auto 1fr;
+
+    gap: 8px 12px;
+
+    align-items: center;
+
+    padding: 14px 16px;
+
+    border: 1px solid #e3e9e4;
+
+    border-radius: 10px;
+
+    margin-bottom: 25px;
+}
+
+.rating-order-info span {
+    color: #718078;
+
+    font-size: 12px;
+}
+
+.rating-order-info strong {
+    color: #284538;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   STAR RATING
+========================================= */
+
+.star-rating {
+    text-align: center;
+
+    padding: 5px 0 23px;
+}
+
+.star-rating p {
+    margin: 0 0 10px;
+
+    color: #52655a;
+
+    font-size: 14px;
+}
+
+.stars {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 5px;
+}
+
+.star {
+    border: none;
+
+    background: transparent;
+
+    color: #d7ded9;
+
+    font-size: 42px;
+
+    line-height: 1;
+
+    padding: 3px;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.15s ease,
+        color 0.15s ease;
+}
+
+.star:hover {
+    transform: scale(1.12);
+}
+
+.star.active {
+    color: #f4b400;
+}
+
+.rating-text {
+    display: block;
+
+    color: #176b3a;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    margin-top: 7px;
+}
+
+
+/* =========================================
+   REVIEW
+========================================= */
+
+.review-field {
+    position: relative;
+
+    margin-bottom: 18px;
+}
+
+.review-field label {
+    display: block;
+
+    color: #294438;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    margin-bottom: 8px;
+}
+
+.review-field label span {
+    color: #89968f;
+
+    font-weight: 400;
+}
+
+.review-field textarea {
+    width: 100%;
+
+    min-height: 105px;
+
+    resize: vertical;
+
+    box-sizing: border-box;
+
+    border: 1px solid #d7e0d9;
+
+    border-radius: 9px;
+
+    padding: 12px 14px;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    color: #24382d;
+
+    outline: none;
+}
+
+.review-field textarea:focus {
+    border-color: #23834a;
+
+    box-shadow:
+        0 0 0 3px rgba(35, 131, 74, 0.08);
+}
+
+.review-field textarea::placeholder {
+    color: #9aa59f;
+}
+
+.review-field small {
+    display: block;
+
+    text-align: right;
+
+    color: #89968f;
+
+    font-size: 11px;
+
+    margin-top: 4px;
+}
+
+
+/* =========================================
+   ERROR
+========================================= */
+
+.rating-error {
+    background: #fff1f1;
+
+    color: #a52b24;
+
+    border: 1px solid #ffd3d3;
+
+    border-radius: 8px;
+
+    padding: 10px 12px;
+
+    font-size: 13px;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   ACTIONS
+========================================= */
+
+.rating-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    padding-top: 18px;
+
+    border-top: 1px solid #e5ebe6;
+}
+
+.rating-cancel,
+.rating-submit {
+    padding: 11px 20px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.rating-cancel {
+    background: white;
+
+    color: #52645a;
+
+    border: 1px solid #d1dbd4;
+}
+
+.rating-cancel:hover {
+    background: #f5f8f5;
+}
+
+.rating-submit {
+    background: #23834a;
+
+    color: white;
+
+    border: 1px solid #23834a;
+}
+
+.rating-submit:hover {
+    background: #176b3a;
+}
+
+.rating-submit:disabled,
+.rating-cancel:disabled {
+    opacity: 0.55;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 550px) {
+
+    .rating-modal {
+        padding: 22px;
+
+        border-radius: 14px;
+    }
+
+    .rating-modal-header h2 {
+        font-size: 23px;
+    }
+
+    .rating-order-info {
+        grid-template-columns:
+            auto 1fr;
+    }
+
+    .star {
+        font-size: 36px;
+    }
+
+    .rating-actions {
+        flex-direction: column-reverse;
+    }
+
+    .rating-cancel,
+    .rating-submit {
+        width: 100%;
+    }
+
+}

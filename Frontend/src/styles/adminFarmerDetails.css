@@ -1,0 +1,1149 @@
+/* =========================================================
+   ADMIN FARMER DETAILS
+========================================================= */
+
+.admin-farmer-details-page {
+    min-height: 100vh;
+
+    padding: 40px 7% 70px;
+
+    box-sizing: border-box;
+
+    background: #f5f9f6;
+
+    color: #123c2b;
+}
+
+
+/* =========================================================
+   BACK BUTTON
+========================================================= */
+
+.details-back-btn {
+    margin-bottom: 25px;
+
+    padding: 9px 15px;
+
+    border: 1px solid #cbdcd1;
+
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    color: #216b42;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+.details-back-btn:hover {
+    background: #edf7f0;
+
+    border-color: #8fbea0;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.farmer-details-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+    padding: 28px;
+
+    margin-bottom: 28px;
+
+    background: #ffffff;
+
+    border: 1px solid #dce7df;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 6px 20px rgba(20, 70, 40, 0.06);
+}
+
+
+/* =========================================================
+   PROFILE
+========================================================= */
+
+.farmer-details-profile {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+}
+
+
+.farmer-details-avatar {
+    width: 78px;
+
+    height: 78px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #e3f3e8;
+
+    color: #176b3a;
+
+    font-size: 32px;
+
+    font-weight: 800;
+}
+
+
+.details-page-label {
+    margin: 0 0 7px;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    color: #1c7842;
+}
+
+
+.farmer-details-profile h1 {
+    margin: 0;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 36px;
+
+    line-height: 1.2;
+
+    color: #063d2b;
+}
+
+
+.farmer-id-text {
+    margin: 7px 0 0;
+
+    color: #718078;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   CROP COUNT
+========================================================= */
+
+.farmer-details-count {
+    min-width: 145px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 16px 20px;
+
+    border: 1px solid #d7e5dc;
+
+    border-radius: 11px;
+
+    background: #f8fbf9;
+}
+
+
+.details-count-icon {
+    width: 43px;
+
+    height: 43px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: #e7f5eb;
+
+    font-size: 21px;
+}
+
+
+.farmer-details-count div {
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+.farmer-details-count strong {
+    color: #176b3a;
+
+    font-size: 25px;
+}
+
+
+.farmer-details-count span:last-child {
+    color: #718078;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   INFORMATION SECTION
+========================================================= */
+
+.farmer-information-section {
+    margin-bottom: 25px;
+
+    padding: 27px;
+
+    background: #ffffff;
+
+    border: 1px solid #dce7df;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 18px rgba(20, 70, 40, 0.05);
+}
+
+
+.details-section-heading {
+    margin-bottom: 20px;
+}
+
+
+.details-section-heading p {
+    margin: 0 0 5px;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.4px;
+
+    color: #1c7842;
+}
+
+
+.details-section-heading h2 {
+    margin: 0;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 25px;
+
+    color: #063d2b;
+}
+
+
+/* =========================================================
+   INFORMATION GRID
+========================================================= */
+
+.farmer-information-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+}
+
+
+.farmer-info-card {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    min-height: 82px;
+
+    padding: 15px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #e0e9e3;
+
+    border-radius: 10px;
+
+    background: #fbfdfb;
+}
+
+
+.farmer-info-icon {
+    width: 43px;
+
+    height: 43px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 9px;
+
+    background: #edf7f0;
+
+    font-size: 19px;
+}
+
+
+.farmer-info-card div:last-child {
+    min-width: 0;
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+.farmer-info-card small {
+    margin-bottom: 5px;
+
+    color: #7a8881;
+
+    font-size: 11px;
+
+    font-weight: 600;
+}
+
+
+.farmer-info-card strong {
+    overflow-wrap: anywhere;
+
+    color: #244536;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   SUMMARY
+========================================================= */
+
+.farmer-summary-section {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+}
+
+
+.farmer-summary-card {
+    display: flex;
+
+    gap: 16px;
+
+    padding: 22px;
+
+    background: #ffffff;
+
+    border: 1px solid #dce7df;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 5px 18px rgba(20, 70, 40, 0.05);
+}
+
+
+.summary-icon {
+    width: 50px;
+
+    height: 50px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 11px;
+
+    background: #eaf6ed;
+
+    font-size: 23px;
+}
+
+
+.farmer-summary-card > div:last-child {
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+.farmer-summary-card small {
+    color: #77867e;
+
+    font-size: 11px;
+
+    font-weight: 600;
+}
+
+
+.farmer-summary-card strong {
+    margin-top: 4px;
+
+    color: #176b3a;
+
+    font-size: 23px;
+}
+
+
+.farmer-summary-card p {
+    margin: 5px 0 0;
+
+    color: #7b8982;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   COMING SECTION
+========================================================= */
+
+.farmer-details-coming-section {
+    padding: 27px;
+
+    background: #edf7f0;
+
+    border: 1px solid #d3e7d9;
+
+    border-radius: 14px;
+}
+
+
+.farmer-details-coming-section h2 {
+    margin: 0 0 8px;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 25px;
+
+    color: #063d2b;
+}
+
+
+.farmer-details-coming-section > p:last-child {
+    max-width: 750px;
+
+    margin: 0;
+
+    color: #60756a;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.admin-farmer-details-loading {
+    min-height: 420px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #ffffff;
+
+    border: 1px solid #dce7df;
+
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+
+.details-loading-icon {
+    width: 65px;
+
+    height: 65px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-bottom: 15px;
+
+    border-radius: 50%;
+
+    background: #edf7f0;
+
+    font-size: 28px;
+}
+
+
+.admin-farmer-details-loading h3 {
+    margin: 0;
+
+    color: #173e2d;
+
+    font-size: 19px;
+}
+
+
+.admin-farmer-details-loading p {
+    margin: 8px 0 0;
+
+    color: #718078;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   ERROR
+========================================================= */
+
+.admin-farmer-details-error {
+    min-height: 380px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 30px;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    border: 1px solid #ead4d4;
+
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+
+.details-error-icon {
+    font-size: 35px;
+
+    margin-bottom: 12px;
+}
+
+
+.admin-farmer-details-error h2 {
+    margin: 0;
+
+    color: #173e2d;
+}
+
+
+.admin-farmer-details-error p {
+    margin: 8px 0 20px;
+
+    color: #718078;
+
+    font-size: 14px;
+}
+
+
+.admin-farmer-details-error button {
+    padding: 10px 17px;
+
+    border: 1px solid #277747;
+
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    color: #176b3a;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+
+.admin-farmer-details-error button:hover {
+    background: #277747;
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 850px) {
+
+    .admin-farmer-details-page {
+        padding-left: 5%;
+
+        padding-right: 5%;
+    }
+
+
+    .farmer-details-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .farmer-details-count {
+        width: 100%;
+
+        box-sizing: border-box;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .admin-farmer-details-page {
+        padding: 28px 5% 50px;
+    }
+
+
+    .farmer-details-profile {
+        align-items: flex-start;
+    }
+
+
+    .farmer-details-avatar {
+        width: 62px;
+
+        height: 62px;
+
+        font-size: 25px;
+    }
+
+
+    .farmer-details-profile h1 {
+        font-size: 29px;
+    }
+
+
+    .farmer-information-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .farmer-summary-section {
+        grid-template-columns: 1fr;
+    }
+
+
+    .farmer-information-section {
+        padding: 21px;
+    }
+
+
+    .farmer-details-header {
+        padding: 21px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 430px) {
+
+    .admin-farmer-details-page {
+        padding-left: 18px;
+
+        padding-right: 18px;
+    }
+
+
+    .farmer-details-profile {
+        gap: 13px;
+    }
+
+
+    .farmer-details-profile h1 {
+        font-size: 25px;
+    }
+
+
+    .farmer-id-text {
+        font-size: 12px;
+    }
+
+
+    .farmer-info-card {
+        padding: 12px;
+    }
+
+}
+/* =========================================================
+   FARMER CROP LISTINGS
+========================================================= */
+
+.farmer-crops-section {
+    margin-bottom: 25px;
+
+    padding: 27px;
+
+    background: #ffffff;
+
+    border: 1px solid #dce7df;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 18px rgba(20, 70, 40, 0.05);
+}
+
+
+/* =========================================================
+   CROP HEADER
+========================================================= */
+
+.farmer-crops-header {
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 20px;
+}
+
+
+.farmer-crops-header h2 {
+    margin: 0;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 27px;
+
+    color: #063d2b;
+}
+
+
+.farmer-crops-header p:last-child {
+    margin: 7px 0 0;
+
+    color: #718078;
+
+    font-size: 13px;
+}
+
+
+.crop-total-badge {
+    padding: 9px 15px;
+
+    border-radius: 8px;
+
+    background: #edf7f0;
+
+    color: #176b3a;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   CROP TABLE WRAPPER
+========================================================= */
+
+.farmer-crops-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+
+    border: 1px solid #dce7df;
+
+    border-radius: 10px;
+}
+
+
+/* =========================================================
+   CROP TABLE
+========================================================= */
+
+.farmer-crops-table {
+    width: 100%;
+
+    min-width: 850px;
+
+    border-collapse: collapse;
+}
+
+
+.farmer-crops-table thead {
+    background: #edf7f0;
+}
+
+
+.farmer-crops-table th {
+    padding: 14px 15px;
+
+    text-align: left;
+
+    border-bottom: 1px solid #dce7df;
+
+    color: #315d47;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+
+.farmer-crops-table td {
+    padding: 15px;
+
+    border-bottom: 1px solid #edf1ee;
+
+    color: #4d6258;
+
+    font-size: 13px;
+
+    vertical-align: middle;
+}
+
+
+.farmer-crops-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+.farmer-crops-table tbody tr:hover {
+    background: #fafcfb;
+}
+
+
+/* =========================================================
+   CROP NAME
+========================================================= */
+
+.admin-crop-name {
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+    min-width: 150px;
+}
+
+
+.admin-crop-icon {
+    width: 39px;
+
+    height: 39px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 8px;
+
+    background: #edf7f0;
+
+    font-size: 18px;
+}
+
+
+.admin-crop-name div:last-child {
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+.admin-crop-name strong {
+    color: #193f2f;
+
+    font-size: 13px;
+}
+
+
+.admin-crop-name small {
+    margin-top: 3px;
+
+    color: #84918b;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   CATEGORY
+========================================================= */
+
+.crop-category {
+    padding: 5px 9px;
+
+    border-radius: 6px;
+
+    background: #f2f6f3;
+
+    color: #50675b;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   QUANTITY
+========================================================= */
+
+.crop-quantity {
+    color: #315b47;
+
+    font-size: 13px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   PRICE
+========================================================= */
+
+.crop-price {
+    color: #176b3a;
+
+    font-size: 14px;
+
+    white-space: nowrap;
+}
+
+
+.crop-price small {
+    color: #7a8881;
+
+    font-size: 10px;
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.crop-status {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 5px 9px;
+
+    border-radius: 20px;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+
+.crop-status.active {
+    background: #e5f6ea;
+
+    color: #19733d;
+}
+
+
+.crop-status.sold {
+    background: #fff1d9;
+
+    color: #a76600;
+}
+
+
+.crop-status.inactive {
+    background: #f0f1f1;
+
+    color: #69736e;
+}
+
+
+/* =========================================================
+   DATE
+========================================================= */
+
+.crop-date {
+    color: #6f7e76;
+
+    font-size: 12px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   NO CROPS
+========================================================= */
+
+.farmer-no-crops {
+    min-height: 220px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 30px;
+
+    box-sizing: border-box;
+
+    border: 1px dashed #cbdcd1;
+
+    border-radius: 10px;
+
+    background: #fbfdfb;
+
+    text-align: center;
+}
+
+
+.farmer-no-crops > div {
+    width: 55px;
+
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-bottom: 12px;
+
+    border-radius: 50%;
+
+    background: #edf7f0;
+
+    font-size: 25px;
+}
+
+
+.farmer-no-crops h3 {
+    margin: 0;
+
+    color: #173e2d;
+
+    font-size: 18px;
+}
+
+
+.farmer-no-crops p {
+    margin: 7px 0 0;
+
+    color: #718078;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .farmer-crops-section {
+        padding: 21px;
+    }
+
+
+    .farmer-crops-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .crop-total-badge {
+        align-self: flex-start;
+    }
+
+}

@@ -1,0 +1,893 @@
+/* =========================================
+   FARMER ORDERS
+========================================= */
+
+.farmer-orders {
+
+    max-width:
+        1200px;
+
+    margin:
+        70px auto;
+
+    padding:
+        0 6%;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.farmer-orders-header {
+
+    display:
+        flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        flex-end;
+
+    gap:
+        20px;
+
+    margin-bottom:
+        28px;
+}
+
+
+.farmer-orders-label {
+
+    margin:
+        0 0 7px;
+
+    color:
+        #246b43;
+
+    font-size:
+        12px;
+
+    font-weight:
+        800;
+
+    letter-spacing:
+        1.5px;
+}
+
+
+.farmer-orders-header h2 {
+
+    margin:
+        0;
+
+    color:
+        #17351f;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size:
+        34px;
+}
+
+
+.farmer-orders-header p {
+
+    margin:
+        8px 0 0;
+
+    color:
+        #68766d;
+
+    font-size:
+        14px;
+}
+
+
+.farmer-order-count {
+
+    padding:
+        10px 15px;
+
+    border-radius:
+        20px;
+
+    background:
+        #eaf5ec;
+
+    color:
+        #246b43;
+
+    font-size:
+        13px;
+
+    font-weight:
+        700;
+}
+
+
+/* =========================================
+   ORDER LIST
+========================================= */
+
+.farmer-order-list {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    gap:
+        18px;
+}
+
+
+/* =========================================
+   ORDER CARD
+========================================= */
+
+.farmer-order-card {
+
+    padding:
+        24px;
+
+    background:
+        white;
+
+    border:
+        1px solid #dfe7e1;
+
+    border-radius:
+        17px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(23, 53, 31, 0.05);
+
+    transition:
+        0.2s;
+}
+
+
+.farmer-order-card:hover {
+
+    box-shadow:
+        0 10px 30px
+        rgba(23, 53, 31, 0.09);
+}
+
+
+/* =========================================
+   TOP
+========================================= */
+
+.farmer-order-top {
+
+    display:
+        flex;
+
+    align-items:
+        flex-start;
+
+    justify-content:
+        space-between;
+
+    gap:
+        20px;
+}
+
+
+.order-number {
+
+    display:
+        block;
+
+    margin-bottom:
+        5px;
+
+    color:
+        #7a867e;
+
+    font-size:
+        12px;
+
+    font-weight:
+        700;
+}
+
+
+.farmer-order-top h3 {
+
+    margin:
+        0;
+
+    color:
+        #17351f;
+
+    font-size:
+        21px;
+}
+
+
+/* =========================================
+   STATUS
+========================================= */
+
+.farmer-order-status {
+
+    padding:
+        6px 13px;
+
+    border-radius:
+        20px;
+
+    font-size:
+        11px;
+
+    font-weight:
+        800;
+
+    text-transform:
+        capitalize;
+}
+
+
+.farmer-order-status.pending {
+
+    background:
+        #fff3d4;
+
+    color:
+        #9a6b00;
+}
+
+
+.farmer-order-status.accepted {
+
+    background:
+        #e3f5e8;
+
+    color:
+        #246b43;
+}
+
+
+.farmer-order-status.rejected {
+
+    background:
+        #fde8e8;
+
+    color:
+        #b42318;
+}
+.farmer-order-status.awaiting_payment {
+    background: #fef3c7;
+    color: #92400e;
+}
+.farmer-order-status.paid {
+    background: #dcfce7;
+    color: #166534;
+}
+.farmer-order-status.out_for_delivery {
+    background: #dbeafe;
+    color: #1e40af;
+}
+.farmer-order-status.completed {
+    background: #e3f5e8;
+    color: #246b43;
+}
+.farmer-order-status.cancelled {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+
+
+/* =========================================
+   BUYER
+========================================= */
+
+.buyer-info {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        12px;
+
+    margin-top:
+        18px;
+
+    padding:
+        13px;
+
+    border-radius:
+        10px;
+
+    background:
+        #f7f9f7;
+}
+
+
+.buyer-info > span {
+
+    width:
+        38px;
+
+    height:
+        38px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        50%;
+
+    background:
+        #eaf5ec;
+
+    font-size:
+        18px;
+}
+
+
+.buyer-info div {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    gap:
+        3px;
+}
+
+
+.buyer-info small {
+
+    color:
+        #7a867e;
+
+    font-size:
+        11px;
+}
+
+
+.buyer-info strong {
+
+    color:
+        #17351f;
+
+    font-size:
+        14px;
+}
+
+
+/* =========================================
+   DETAILS
+========================================= */
+
+.farmer-order-details {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap:
+        15px;
+
+    margin-top:
+        18px;
+
+    padding:
+        18px 0;
+
+    border-top:
+        1px solid #e5ebe6;
+
+    border-bottom:
+        1px solid #e5ebe6;
+}
+
+
+.farmer-order-details div {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    gap:
+        5px;
+}
+
+
+.farmer-order-details small {
+
+    color:
+        #7a867e;
+
+    font-size:
+        11px;
+}
+
+
+.farmer-order-details strong {
+
+    color:
+        #17351f;
+
+    font-size:
+        14px;
+}
+
+
+.farmer-order-total {
+
+    color:
+        #246b43 !important;
+
+    font-size:
+        17px !important;
+}
+
+
+/* =========================================
+   ACTIONS
+========================================= */
+
+.farmer-order-actions {
+
+    display:
+        flex;
+
+    gap:
+        12px;
+
+    margin-top:
+        18px;
+}
+
+
+.accept-order-btn,
+.reject-order-btn {
+
+    padding:
+        11px 18px;
+
+    border-radius:
+        9px;
+
+    font-size:
+        13px;
+
+    font-weight:
+        700;
+
+    cursor:
+        pointer;
+
+    transition:
+        0.2s;
+}
+
+
+.accept-order-btn {
+
+    border:
+        none;
+
+    background:
+        #246b43;
+
+    color:
+        white;
+}
+
+
+.accept-order-btn:hover {
+
+    background:
+        #1c5736;
+
+    transform:
+        translateY(-1px);
+}
+
+
+.reject-order-btn {
+
+    border:
+        1px solid #d6dcd7;
+
+    background:
+        white;
+
+    color:
+        #b42318;
+}
+
+
+.reject-order-btn:hover {
+
+    background:
+        #fff1f1;
+
+    border-color:
+        #e3b5b5;
+}
+
+
+.accept-order-btn:disabled,
+.reject-order-btn:disabled {
+
+    opacity:
+        0.55;
+
+    cursor:
+        not-allowed;
+
+    transform:
+        none;
+}
+
+
+/* =========================================
+   EMPTY
+========================================= */
+
+.farmer-orders-empty {
+
+    min-height:
+        240px;
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    background:
+        white;
+
+    border:
+        1px solid #dfe7e1;
+
+    border-radius:
+        17px;
+
+    text-align:
+        center;
+}
+
+
+.farmer-orders-empty > div {
+
+    font-size:
+        45px;
+}
+
+
+.farmer-orders-empty h3 {
+
+    margin:
+        12px 0 5px;
+
+    color:
+        #17351f;
+}
+
+
+.farmer-orders-empty p {
+
+    margin:
+        0;
+
+    color:
+        #68766d;
+
+    font-size:
+        14px;
+}
+
+
+/* =========================================
+   LOADING
+========================================= */
+
+.farmer-orders-loading {
+
+    min-height:
+        250px;
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    text-align:
+        center;
+}
+
+
+.loading-icon {
+
+    font-size:
+        42px;
+}
+
+
+.farmer-orders-loading h3 {
+
+    color:
+        #17351f;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 800px) {
+
+    .farmer-orders {
+
+        padding:
+            0 20px;
+
+    }
+
+
+    .farmer-order-details {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .farmer-orders-header {
+
+        align-items:
+            flex-start;
+
+        flex-direction:
+            column;
+
+    }
+
+
+    .farmer-order-top {
+
+        flex-direction:
+            column;
+
+    }
+
+
+    .farmer-order-details {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    .farmer-order-actions {
+
+        flex-direction:
+            column;
+
+    }
+
+
+    .accept-order-btn,
+    .reject-order-btn {
+
+        width:
+            100%;
+
+    }
+
+}
+.complete-order-btn {
+    background: #23834a;
+    color: white;
+    border: 1px solid #23834a;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.complete-order-btn:hover {
+    background: #176b3a;
+}
+
+.complete-order-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+/* ==========================================
+   FARMER DELIVERY ADDRESS
+========================================== */
+
+.farmer-delivery-section {
+    margin-top: 22px;
+    padding: 18px 20px;
+    border: 1px solid #d9e7df;
+    border-radius: 14px;
+    background: #f7fbf8;
+}
+
+
+/* ==========================================
+   DELIVERY HEADER
+========================================== */
+
+.farmer-delivery-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+
+.farmer-delivery-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: #e5f4ea;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+
+.farmer-delivery-header div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+
+.farmer-delivery-header span {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    color: #237a45;
+}
+
+
+.farmer-delivery-header strong {
+    font-size: 15px;
+    color: #063b28;
+}
+
+
+/* ==========================================
+   PHONE
+========================================== */
+
+.farmer-delivery-phone {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #304b42;
+}
+
+
+/* ==========================================
+   ADDRESS
+========================================== */
+
+.farmer-delivery-address {
+    line-height: 1.7;
+    font-size: 14px;
+    color: #304b42;
+    padding-left: 2px;
+}
+
+
+/* ==========================================
+   PINCODE
+========================================== */
+
+.farmer-delivery-pincode {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #50655d;
+}
+
+
+/* ==========================================
+   DELIVERY INSTRUCTIONS
+========================================== */
+
+.farmer-delivery-instructions {
+    display: flex;
+    gap: 9px;
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: #fffdf4;
+    border: 1px solid #eee5b9;
+}
+
+
+.farmer-delivery-instructions > span {
+    font-size: 16px;
+}
+
+
+.farmer-delivery-instructions strong {
+    display: block;
+    font-size: 12px;
+    color: #65551c;
+    margin-bottom: 3px;
+}
+
+
+.farmer-delivery-instructions p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #5f5b43;
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 700px) {
+
+    .farmer-delivery-section {
+        padding: 15px;
+    }
+
+    .farmer-delivery-address {
+        font-size: 13px;
+    }
+
+}

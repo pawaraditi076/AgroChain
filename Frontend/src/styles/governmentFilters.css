@@ -1,0 +1,264 @@
+
+/* ==========================================
+   GOVERNMENT FILTER SECTION
+========================================== */
+
+.government-filters {
+    width: 100%;
+    margin-bottom: 35px;
+}
+
+
+/* ==========================================
+   SEARCH
+========================================== */
+
+.government-search-box {
+    position: relative;
+
+    width: 100%;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 0 16px;
+
+    background: #ffffff;
+    border: 1px solid #dfe7e2;
+    border-radius: 10px;
+
+    box-sizing: border-box;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.government-search-box:focus-within {
+    border-color: #23834a;
+
+    box-shadow:
+        0 0 0 3px rgba(35, 131, 74, 0.08);
+}
+
+.government-search-icon {
+    font-size: 17px;
+    flex-shrink: 0;
+}
+
+.government-search-box input {
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    outline: none;
+    background: transparent;
+
+    color: #344054;
+    font-size: 14px;
+}
+
+.government-search-box input::placeholder {
+    color: #98a2b3;
+}
+
+
+/* ==========================================
+   SEARCH CLEAR BUTTON
+========================================== */
+
+.government-search-clear {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 28px;
+    height: 28px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #eef5ef;
+    color: #155d3a;
+
+    font-size: 20px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.government-search-clear:hover {
+    background: #dcecdf;
+}
+
+
+/* ==========================================
+   FILTER ROW
+   STATE + APPLICATION MODE
+========================================== */
+
+.government-filter-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 18px;
+
+    margin-top: 18px;
+    flex-wrap: wrap;
+}
+
+.government-filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+
+    min-width: 190px;
+    flex: 1 1 0;
+}
+
+.government-filter-group label {
+    color: #475467;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.government-filter-group select {
+    width: 100%;
+    height: 44px;
+
+    padding: 0 12px;
+
+    border: 1px solid #dfe7e2;
+    border-radius: 8px;
+
+    background: #ffffff;
+    color: #344054;
+
+    font-size: 13px;
+    outline: none;
+    cursor: pointer;
+
+    box-sizing: border-box;
+}
+
+.government-filter-group select:focus {
+    border-color: #23834a;
+
+    box-shadow:
+        0 0 0 3px rgba(35, 131, 74, 0.08);
+}
+
+
+/* ==========================================
+   CLEAR FILTERS BUTTON
+========================================== */
+
+.government-clear-btn {
+    min-height: 44px;
+
+    padding: 0 16px;
+
+    border: 1px solid #1d7546;
+    border-radius: 8px;
+
+    background: #ffffff;
+    color: #17643e;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    white-space: nowrap;
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.government-clear-btn:hover {
+    background: #17643e;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+
+/* ==========================================
+   ACTIVE FILTER SUMMARY
+========================================== */
+
+.government-filter-summary {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin-top: 14px;
+
+    font-size: 13px;
+    color: #527064;
+}
+
+
+/* ==========================================
+   FILTER TAG
+========================================== */
+
+.filter-tag {
+    padding: 6px 10px;
+
+    border-radius: 20px;
+
+    background: #edf7ef;
+    border: 1px solid #d6eadb;
+
+    color: #17643e;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 900px) {
+    .government-filter-row {
+        gap: 14px;
+    }
+
+    .government-filter-group {
+        min-width: 160px;
+    }
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+    .government-filter-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .government-filter-group {
+        width: 100%;
+        min-width: 0;
+        flex: none;
+    }
+
+    .government-clear-btn {
+        width: 100%;
+    }
+
+    .government-filter-summary {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

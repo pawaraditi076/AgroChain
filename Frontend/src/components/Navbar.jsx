@@ -1,15 +1,20 @@
 import { useState } from "react";
-import {Link,useNavigate, useLocation} from "react-router-dom";
+import { Link, useNavigate, useLocation } from "react-router-dom";
 
-import {FaSeedling,FaUserCircle,FaBars,FaTimes} from "react-icons/fa";
+import { FaSeedling, FaUserCircle, FaBars, FaTimes } from "react-icons/fa";
+
+import { useToast } from "./ToastProvider";
 
 import "../styles/navbar.css";
+import CropRecommendation from './../pages/CropRecommendation';
 
 
 function Navbar() {
 
     const navigate = useNavigate();
     const location = useLocation();
+
+    const { success } = useToast();
 
     const [menuOpen, setMenuOpen] = useState(false);
 
@@ -75,6 +80,8 @@ function Navbar() {
 
         setMenuOpen(false);
 
+        success("Logout successful!");
+
         navigate("/");
 
     };
@@ -84,31 +91,43 @@ function Navbar() {
     // DASHBOARD
     // ==========================================
 
-    const handleDashboard = () => {
+   // ==========================================
+// DASHBOARD / PROFILE
+// ==========================================
 
-        closeMenu();
+const handleDashboard = () => {
 
+    closeMenu();
 
-        if (role === "farmer") {
+    console.log("Dashboard clicked");
+    console.log("Current role:", role);
 
-            navigate("/farmer-profile");
+    if (role === "farmer") {
 
-        }
+        navigate("/farmer-profile");
 
-        else if (role === "buyer") {
+    }
 
-            navigate("/buyer-profile");
+    else if (role === "buyer") {
 
-        }
+        navigate("/buyer-profile");
 
-        else if (role === "admin") {
+    }
 
-            navigate("/admin");
+    else if (role === "admin") {
 
-        }
+        navigate("/admin-profile");
 
-    };
+    }
 
+    else {
+
+        console.log("Unknown user role:", role);
+        navigate("/login");
+
+    }
+
+};
 
     return (
 
@@ -337,15 +356,15 @@ function Navbar() {
                                 </li>
 
 
-                                {/* AI ADVISOR */}
+                                {/* CropRecommendation */}
 
                                 <li>
 
                                     <Link
-                                        to="/advisor"
+                                        to="/CropRecommendation"
                                         className={
                                             isActive(
-                                                "/advisor"
+                                                "/CropRecommendation"
                                             )
                                                 ? "active"
                                                 : ""
@@ -354,7 +373,7 @@ function Navbar() {
                                             closeMenu
                                         }
                                     >
-                                        AI Crop Advisor
+                                       Crop Recommendation
                                     </Link>
 
                                 </li>
@@ -509,6 +528,7 @@ function Navbar() {
                         {/* DASHBOARD */}
 
                         <button
+                            type="button"
                             className={
                                 "dashboard-btn " +
                                 (
@@ -517,7 +537,9 @@ function Navbar() {
                                             ? "/farmer-profile"
                                             : role === "buyer"
                                                 ? "/buyer-profile"
-                                                : "/admin"
+                                             : role === "admin"
+                                                    ? "/admin-profile"
+                                                    : ""
                                     )
                                         ? "active"
                                         : ""

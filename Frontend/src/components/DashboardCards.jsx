@@ -84,7 +84,7 @@ function DashboardCards({ dashboard }) {
 
                 <div>
                     <h2>
-                        {dashboard.rating} ★
+                        {Number(dashboard.rating || 0).toFixed(2)} ★
                     </h2>
 
                     <p>

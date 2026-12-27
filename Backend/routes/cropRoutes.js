@@ -1,56 +1,56 @@
 const express = require("express");
-
 const router = express.Router();
+const cropController = require("../controllers/cropController");
+const verifyToken = require("../middleware/authMiddleware");
+const { authorizeRoles } = require("../middleware/authMiddleware");
+const upload = require("../middleware/uploadMiddleware");
 
-const cropController =
-    require("../controllers/cropController");
+// PRE-VERIFY CROP IMAGE
+router.post(
+    "/verify-image",
+    verifyToken,
+    upload.single("image"),
+    cropController.verifyCropImageEndpoint
+);
 
-const verifyToken =
-    require("../middleware/authMiddleware");
-
-
-// ==========================================
-// CROP ROUTES
-// ==========================================
-
-// Add Crop
+// ADD CROP (Farmer or Admin)
 router.post(
     "/",
     verifyToken,
+    authorizeRoles("farmer", "admin"),
+    upload.single("image"),
     cropController.addCrop
 );
 
-
-// Get Logged-in Farmer's Crops
+// GET ALL CROPS
 router.get(
     "/",
     verifyToken,
     cropController.getAllCrops
 );
 
-
-// Get Single Crop
+// GET SINGLE CROP
 router.get(
     "/:id",
     verifyToken,
     cropController.getCropById
 );
 
-
-// Edit Crop
+// UPDATE CROP (Farmer or Admin)
 router.put(
     "/:id",
     verifyToken,
+    authorizeRoles("farmer", "admin"),
+    upload.single("image"),
     cropController.updateCrop
 );
 
-
-// Delete Crop
+// DELETE CROP (Farmer or Admin)
 router.delete(
     "/:id",
     verifyToken,
+    authorizeRoles("farmer", "admin"),
     cropController.deleteCrop
 );
-
 
 module.exports = router;

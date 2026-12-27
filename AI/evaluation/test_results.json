@@ -1,0 +1,7 @@
+{
+    "number_of_classes": 91,
+    "test_loss": 0.16823464632034302,
+    "test_accuracy": 0.9297276139259338,
+    "test_accuracy_percentage": 92.97276139259338,
+    "test_images": 10132
+}

@@ -1,0 +1,672 @@
+/* =========================================================
+   ADMIN BUYERS PAGE
+========================================================= */
+
+.admin-buyers-page {
+    min-height: 100vh;
+
+    padding: 40px 7% 70px;
+
+    box-sizing: border-box;
+
+    background: #f5f9f6;
+
+    color: #173e2d;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.admin-buyers-header {
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+    margin-bottom: 28px;
+}
+
+
+.admin-buyer-back-btn {
+    margin-bottom: 18px;
+
+    padding: 8px 13px;
+
+    border: 1px solid #cbdcd1;
+
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    color: #216b42;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+
+.admin-buyer-back-btn:hover {
+    background: #edf7f0;
+}
+
+
+.admin-buyer-label {
+    margin: 0 0 7px;
+
+    color: #1c7842;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+}
+
+
+.admin-buyers-header h1 {
+    margin: 0;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 36px;
+
+    color: #063d2b;
+}
+
+
+.admin-buyer-subtitle {
+    margin: 8px 0 0;
+
+    color: #718078;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   COUNT
+========================================================= */
+
+.admin-buyer-count {
+    min-width: 110px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 15px 22px;
+
+    border: 1px solid #d5e5da;
+
+    border-radius: 12px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 4px 15px rgba(20, 70, 40, 0.05);
+}
+
+
+.admin-buyer-count strong {
+    color: #176b3a;
+
+    font-size: 28px;
+}
+
+
+.admin-buyer-count span {
+    margin-top: 2px;
+
+    color: #74827b;
+
+    font-size: 11px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   TOOLBAR
+========================================================= */
+
+.admin-buyers-toolbar {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 15px;
+
+    padding: 15px;
+
+    background: #ffffff;
+
+    border: 1px solid #dce7df;
+
+    border-radius: 12px;
+}
+
+
+.admin-buyer-search {
+    flex: 1;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    padding: 0 13px;
+
+    height: 43px;
+
+    border: 1px solid #d4e1d9;
+
+    border-radius: 8px;
+
+    background: #fbfdfb;
+}
+
+
+.admin-buyer-search span {
+    font-size: 15px;
+}
+
+
+.admin-buyer-search input {
+    width: 100%;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: #284737;
+
+    font-size: 13px;
+}
+
+
+.admin-buyer-search input::placeholder {
+    color: #8a9690;
+}
+
+
+.admin-buyer-refresh-btn {
+    height: 43px;
+
+    padding: 0 17px;
+
+    border: 1px solid #277747;
+
+    border-radius: 8px;
+
+    background: #277747;
+
+    color: #ffffff;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+
+.admin-buyer-refresh-btn:hover {
+    background: #1e633a;
+}
+
+
+.admin-buyer-refresh-btn:disabled {
+    opacity: 0.6;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   RESULT COUNT
+========================================================= */
+
+.admin-buyer-results {
+    margin: 15px 2px;
+
+    color: #718078;
+
+    font-size: 12px;
+}
+
+
+.admin-buyer-results strong {
+    color: #315d47;
+}
+
+
+/* =========================================================
+   ERROR
+========================================================= */
+
+.admin-buyers-error {
+    margin-bottom: 15px;
+
+    padding: 13px 15px;
+
+    border: 1px solid #ebcaca;
+
+    border-radius: 9px;
+
+    background: #fff5f5;
+
+    color: #a43b3b;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+========================================================= */
+
+.admin-buyer-table-wrapper {
+    overflow-x: auto;
+
+    background: #ffffff;
+
+    border: 1px solid #dce7df;
+
+    border-radius: 13px;
+
+    box-shadow:
+        0 5px 18px rgba(20, 70, 40, 0.05);
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.admin-buyer-table {
+    width: 100%;
+
+    min-width: 900px;
+
+    border-collapse: collapse;
+}
+
+
+.admin-buyer-table thead {
+    background: #edf7f0;
+}
+
+
+.admin-buyer-table th {
+    padding: 14px 16px;
+
+    text-align: left;
+
+    border-bottom: 1px solid #dce7df;
+
+    color: #315d47;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+
+.admin-buyer-table td {
+    padding: 15px 16px;
+
+    border-bottom: 1px solid #edf1ee;
+
+    vertical-align: middle;
+
+    color: #52665b;
+
+    font-size: 13px;
+}
+
+
+.admin-buyer-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+.admin-buyer-table tbody tr:hover {
+    background: #fafcfb;
+}
+
+
+/* =========================================================
+   BUYER PROFILE
+========================================================= */
+
+.admin-buyer-profile {
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+}
+
+
+.admin-buyer-avatar {
+    width: 42px;
+
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #e3f3e8;
+
+    color: #176b3a;
+
+    font-size: 16px;
+
+    font-weight: 800;
+}
+
+
+.admin-buyer-name {
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+.admin-buyer-name strong {
+    color: #193f2f;
+
+    font-size: 13px;
+}
+
+
+.admin-buyer-name small {
+    margin-top: 3px;
+
+    color: #87938d;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.admin-buyer-contact {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+
+    white-space: nowrap;
+}
+
+
+.admin-buyer-contact span {
+    color: #53675d;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   VILLAGE
+========================================================= */
+
+.admin-buyer-village {
+    color: #53675d;
+
+    font-size: 12px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   ORDER COUNT
+========================================================= */
+
+.admin-buyer-order-count {
+    min-width: 30px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 5px 9px;
+
+    border-radius: 7px;
+
+    background: #edf7f0;
+
+    color: #176b3a;
+
+    font-size: 12px;
+
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   DATE
+========================================================= */
+
+.admin-buyer-date {
+    color: #718078;
+
+    font-size: 11px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   VIEW BUTTON
+========================================================= */
+
+.admin-view-buyer-btn {
+    padding: 7px 14px;
+
+    border: 1px solid #277747;
+
+    border-radius: 7px;
+
+    background: #ffffff;
+
+    color: #176b3a;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+
+.admin-view-buyer-btn:hover {
+    background: #277747;
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+========================================================= */
+
+.admin-buyers-empty {
+    min-height: 300px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 35px;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    border: 1px solid #dce7df;
+
+    border-radius: 13px;
+
+    text-align: center;
+}
+
+
+.admin-buyers-empty-icon {
+    width: 60px;
+
+    height: 60px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-bottom: 14px;
+
+    border-radius: 50%;
+
+    background: #edf7f0;
+
+    font-size: 26px;
+}
+
+
+.admin-buyers-empty h3 {
+    margin: 0;
+
+    color: #173e2d;
+
+    font-size: 19px;
+}
+
+
+.admin-buyers-empty p {
+    margin: 7px 0 0;
+
+    color: #718078;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   CLEAR SEARCH
+========================================================= */
+
+.admin-clear-buyer-search {
+    margin-top: 17px;
+
+    padding: 9px 15px;
+
+    border: 1px solid #277747;
+
+    border-radius: 7px;
+
+    background: #ffffff;
+
+    color: #176b3a;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 750px) {
+
+    .admin-buyers-page {
+        padding: 30px 5% 50px;
+    }
+
+
+    .admin-buyers-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .admin-buyer-count {
+        width: 100%;
+
+        box-sizing: border-box;
+    }
+
+
+    .admin-buyers-toolbar {
+        align-items: stretch;
+
+        flex-direction: column;
+    }
+
+
+    .admin-buyer-refresh-btn {
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .admin-buyers-page {
+        padding-left: 18px;
+
+        padding-right: 18px;
+    }
+
+
+    .admin-buyers-header h1 {
+        font-size: 29px;
+    }
+
+}
